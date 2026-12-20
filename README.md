@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**superdevmonster/SuperDevMonster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="hero.svg" alt="SuperDevMonster — code, create, explore. Illustration of a developer working at two monitors." width="100%" />
 
-Here are some ideas to get you started:
+### A home for code, experiments, and ideas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>Welcome to my corner of GitHub. Browse the repositories, follow what I am exploring, and see what I build next.</p>
+
+<p><a href="https://github.com/SuperDevMonster?tab=repositories"><strong>Explore my repositories →</strong></a></p>
+
+---
+
+### 💎 Technologies around this profile 💎
+
+`Python` · `JavaScript` · `TypeScript` · `Java` · `Go`
+
+<sub>These languages appear across the public repositories here, including forks.</sub>
+
+</div>
